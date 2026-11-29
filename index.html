@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+    <main>
+        <h1>Tic Tac Toe</h1>
+        
+            <div class="msg_container hide">
+                <div class="imge">
+                    <img class="head" src="https://images.openai.com/static-rsc-4/izoFUzVsTOq7YhJ78OnkCFlGO5AxqPltpZVngxSEz6hfLE7J2udZtE0IMkDbk0QcV8weQsN4MJEKc5mf4heLkZFo2EntWcMGVtUvNk23W8A15b2vh79Bp3205OlIs2Fnu5tApVEMVdrkKwsW-B93XRx_jT3xEeHA0L2iS5HXljtndCs0cVJEdd_inl8fvB0-?purpose=fullsize" width="420px">
+                </div>
+                <div class="win">
+                    <p id="msg">Winner!!!</p>
+                    <button id="new-btn">New Game</button>
+                </div>
+            </div>
+
+        <div class="container">
+            <div class="img3"><div class="img2"></div></div>
+            <div class="game">
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+            </div>
+        </div>
+        
+        <button id="reset-butt">Reset Game</button>
+    </main>
+</body>
+<script src="app.js" defer></script>
+</html>
