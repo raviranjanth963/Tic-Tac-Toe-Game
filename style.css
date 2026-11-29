@@ -62,8 +62,8 @@ h1 {
 }
 
 .img2 {
-    height: 420px;
-    width: 420px;
+    height: 54.69vmin;
+    width: 54.69vmin;
     background-image: url("Glossy.png");
     background-size: cover;
     background-repeat: no-repeat;
