@@ -62,8 +62,8 @@ h1 {
 }
 
 .img2 {
-    height: 380px;
-    width: 380px;
+    height: 250px;
+    width: 250px;
     background-image: url("Glossy.png");
     background-size: cover;
     background-repeat: no-repeat;
@@ -73,6 +73,7 @@ h1 {
 .img3 {
     background: rgba(0, 0, 0, 0.1);
     border-radius: 30px;
+    padding: 8px;
 }
 
 .box {
