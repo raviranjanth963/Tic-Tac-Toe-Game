@@ -17,7 +17,9 @@
     font-family: 'Poppins', sans-serif;
     color: white;
     text-align: center;
-
+    background-image: url("Background.png.png");
+    background-size: cover;
+    background-repeat: repeat;
 }
 
 h1 {
@@ -25,7 +27,7 @@ h1 {
     font-weight: bolder;
     color: #fff;
     text-shadow: 0 0 10px #00d9ff, 0 0 25px #8a2be2;
-    background: #302b63;
+    background: rgba(0, 0, 0, 0.5);
     border-bottom: 6px solid rgb(168, 64, 248);
     border-bottom-right-radius: 80px;
     border-right: 6px solid rgb(98, 53, 133);
@@ -33,12 +35,14 @@ h1 {
 }
 
 .container {
-    height: 60vh;
+    height: 74vh;
     min-height: 60vh;
     background: rgba(255, 255, 255, 0.06);
     backdrop-filter: blur(15px);
-    border: 1px solid rgba(0, 217, 255, 0.3);
-    border-top-right-radius: 80px;
+    border: 2px solid aquamarine;
+    border-top: 20px solid aquamarine;
+    border-bottom: 20px solid aquamarine;
+    border-top-right-radius: 110px;
     border-bottom-left-radius: 80px;
     padding: 30px;
     box-shadow: 0 0 30px rgba(0, 217, 255, 0.15);
@@ -72,7 +76,7 @@ h1 {
 }
 
 .img3 {
-    background: rgba(0, 0, 0, 0.1);
+    background: rgba(0, 0, 0, 0.18);
     border-radius: 30px;
     padding: 8px;
 }
@@ -105,7 +109,7 @@ h1 {
 }
 
 .box:active {
-    background: #b2adf0;
+    background: #61cbfc;
 }
 
 #reset-butt {
@@ -149,7 +153,7 @@ h1 {
 .msg_container {
    height: 84vmin;
    text-align: center;
-    background: #0f0c29;
+    background: rgba(0, 0, 0, 0.5);
     border-radius: 80%;
     border: 7px solid rgb(63, 39, 107);
     border-bottom: 24px solid rgb(61, 35, 94);
