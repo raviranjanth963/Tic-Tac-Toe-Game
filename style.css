@@ -399,3 +399,42 @@ img {
         margin: 15px auto;
     }
 }
+
+
+
+/* X color */
+.x-color {
+    color: #20cfff;
+    text-shadow: 0 0 10px #00bfff;
+}
+
+/* O color */
+.o-color {
+    color: #ff4058;
+    text-shadow: 0 0 10px #ff1744;
+}
+
+
+
+.game-img {
+    width: 280px;
+    max-width: 80vw;
+    height: auto;
+    border-radius: 24px;
+    object-fit: contain;
+    display: block;
+    margin: 15px auto;
+}
+
+.imge {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media screen and (max-width: 600px) {
+    .game-img {
+        width: 65vw;
+        max-width: 230px;
+    }
+}
