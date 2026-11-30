@@ -155,6 +155,9 @@ newGameBtn.addEventListener("click", resetGame);
 
 
 
+msgContainer.classList.remove("hide");
+msgContainer.classList.add("hide");
+
 
 // let boxes= document.querySelectorAll(".box");
 // let resetBtn= document.querySelector("#reset-butt");
