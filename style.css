@@ -133,8 +133,6 @@ h1 {
     color: rgb(250, 238, 153);
     border-radius: 1rem;
     border: 1px solid #8d75ff;
-    margin-left: 10px;
-    margin-top: 10px;
     font-weight: bolder;
     cursor: pointer;
     box-shadow: 0 0 15px rgba(100, 50, 255, 0.4);
@@ -146,34 +144,33 @@ h1 {
     font-weight: bold;
     color: rgb(84, 206, 84);
     text-shadow: 0 0 15px #8efb95;
-    margin-right: 34px;
-    margin-top: 10px;
 }
 
 .msg_container {
-   height: 84vmin;
+   height: 110vmin;
    text-align: center;
-    background: rgba(0, 0, 0, 0.5);
-    border-radius: 80%;
-    border: 7px solid rgb(63, 39, 107);
-    border-bottom: 24px solid rgb(61, 35, 94);
-    border-top: 24px solid rgb(61, 35, 94);
+   background: rgba(0, 0, 0, 0.5);
 }
 
 .imge {
-    margin-top: 80px;
-    margin-bottom: 50px;
+    margin-top: 100px;
 }
 
 img {
+    width: 36.46vmin;
+    max-width: 100%;
+    height: auto;
     border-radius: 24px;
+    object-fit: contain;
 }
 
 .win {
    display: flex;
+   flex-wrap: wrap;
     justify-content: center;
     align-items: center;
-    margin-top: 130px;
+    gap: 55px;
+    padding-top: 130px;
 }
 
 .hide {
@@ -296,11 +293,7 @@ img {
 
 
 
-@media screen and (max-width: 600px) {
-    body {
-        background: red !important;
-    }
-}
+
 
 
 
@@ -363,7 +356,7 @@ img {
     .container img {
         order: 2;
         width: 65%;
-        max-width: 240px;
+        max-width: 200px;
         height: auto;
         object-fit: contain;
         margin: 15px auto;
@@ -391,3 +384,24 @@ img {
         display: none !important;
     }
 }
+
+
+
+/* Samsung and other mobile screens */
+@media screen and (max-width: 600px) {
+    img {
+        width: 55vw;
+        max-width: 230px;
+        height: auto;
+        border-radius: 18px;
+        display: block;
+        margin: 15px auto;
+    }
+}
+
+
+/* @media screen and (max-width: 600px) {
+    body {
+        background: red !important;
+    }
+} */
