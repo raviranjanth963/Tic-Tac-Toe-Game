@@ -200,7 +200,7 @@ img {
 
 /* Winning line base */
 
-.game {
+/* .game {
     position: relative;
     overflow: visible;
 }
@@ -225,32 +225,35 @@ img {
 
 /* Horizontal lines */
 
-.game.win-row-1::after {
+/*.game.win-row-1::after {
     display: block;
-    width: 12px;
+    width: 100%;
+    height: 12px;
     left: 0;
     top: 16.66%;
 }
 
 .game.win-row-2::after {
     display: block;
-    width: 12px;
+    width: 100%;
+    height: 12px;
     left: 0;
     top: 50%;
 }
 
 .game.win-row-3::after {
     display: block;
-    width: 12px;
+    width: 100%;
+    height: 12px;
     left: 0;
     top: 83.33%;
 }
 
 /* Vertical lines */
 
-.game.win-col-1::after {
+/*.game.win-col-1::after {
     display: block;
-    width: 12px;
+    width: 100%;
     height: 100%;
     left: 16.66%;
     top: 0;
@@ -258,7 +261,7 @@ img {
 
 .game.win-col-2::after {
     display: block;
-    width: 12px;
+    width: 100%;
     height: 100%;
     left: 50%;
     top: 0;
@@ -266,7 +269,7 @@ img {
 
 .game.win-col-3::after {
     display: block;
-    width: 12px;
+    width: 100%;
     height: 100%;
     left: 83.33%;
     top: 0;
@@ -274,9 +277,10 @@ img {
 
 /* Diagonal: top-left to bottom-right */
 
-.game.win-diagonal-1::after {
+/*.game.win-diagonal-1::after {
     display: block;
-    width: 12px;
+    width: 140%;
+    height: 12px;
     left: -20.7%;
     top: 50%;
     transform: rotate(45deg);
@@ -284,17 +288,131 @@ img {
 
 /* Diagonal: top-right to bottom-left */
 
-.game.win-diagonal-2::after {
+/*.game.win-diagonal-2::after {
     display: block;
-    width: 12px;
+    width: 140%;
+    height: 12px;
     left: -20.7%;
     top: 50%;
     transform: rotate(-45deg);
+} */
+
+
+
+/* WINNING LINE BASE */
+
+.game {
+    position: relative;
+    overflow: visible;
+}
+
+.game::after {
+    content: "";
+    position: absolute;
+    display: none;
+
+    background: #00ffcc;
+    border-radius: 20px;
+
+    box-shadow:
+        0 0 10px #00ffcc,
+        0 0 25px #00ffcc,
+        0 0 40px #00ffcc;
+
+    pointer-events: none;
+    z-index: 10;
+}
+
+/* HORIZONTAL WINNING LINES */
+
+.game.win-row-1::after,
+.game.win-row-2::after,
+.game.win-row-3::after {
+
+    display: block;
+
+    width: 100%;
+    height: 12px;
+
+    left: 0;
+}
+
+.game.win-row-1::after {
+    top: 16.66%;
+    transform: translateY(-50%);
+}
+
+.game.win-row-2::after {
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.game.win-row-3::after {
+    top: 83.33%;
+    transform: translateY(-50%);
 }
 
 
+/* VERTICAL WINNING LINES */
+
+.game.win-col-1::after,
+.game.win-col-2::after,
+.game.win-col-3::after {
+
+    display: block;
+
+    width: 12px;
+    height: 100%;
+
+    top: 0;
+}
+
+.game.win-col-1::after {
+    left: 16.66%;
+    transform: translateX(-50%);
+}
+
+.game.win-col-2::after {
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.game.win-col-3::after {
+    left: 83.33%;
+    transform: translateX(-50%);
+}
 
 
+/* DIAGONAL: TOP LEFT TO BOTTOM RIGHT */
+
+.game.win-diagonal-1::after {
+
+    display: block;
+
+    width: 140%;
+    height: 12px;
+
+    left: -20%;
+    top: 50%;
+
+    transform: rotate(45deg);
+}
+
+
+/* DIAGONAL: TOP RIGHT TO BOTTOM LEFT */
+
+.game.win-diagonal-2::after {
+
+    display: block;
+
+    width: 140%;
+    height: 12px;
+
+    left: -20%;
+    top: 50%;
+
+    transform: rotate(-45deg);
+}
 
 
 

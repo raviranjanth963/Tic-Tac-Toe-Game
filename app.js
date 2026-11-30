@@ -118,22 +118,16 @@ const checkWinner = () => {
         }
     }
 
-    // Check for draw
-    let emptyBoxes = 0;
+    const enableBoxes = () => {
+        for (let box of boxes) {
+            box.disabled = false;
+            box.innerText = "";
 
-    for (let box of boxes) {
-        if (box.innerText === "") {
-            emptyBoxes++;
+            // Remove previous colors
+            box.classList.remove("x-color");
+            box.classList.remove("o-color");
         }
-    }
-
-    if (emptyBoxes === 0) {
-        msg.innerText = "Game Draw!";
-
-        msgContainer.classList.remove("hide");
-
-        disableBoxes();
-    }
+    };
 };
 
 // Box click events
@@ -142,12 +136,27 @@ boxes.forEach((box) => {
     box.addEventListener("click", () => {
 
         if (turn0) {
-            box.innerText = "0";
+
+            box.innerText = "O";
+
+            // Remove previous color
+            box.classList.remove("x-color");
+
+            // Apply O color
             box.classList.add("o-color");
+
             turn0 = false;
+
         } else {
+
             box.innerText = "X";
+
+            // Remove previous color
+            box.classList.remove("o-color");
+
+            // Apply X color
             box.classList.add("x-color");
+
             turn0 = true;
         }
 
